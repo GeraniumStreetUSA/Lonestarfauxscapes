@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 870" width="960" height="870" role="img" aria-labelledby="title desc">
+<title id="title">Article checklist</title><desc id="desc">The difference between living and artificial What a living wall scope covers What an artificial green wall scope covers Product questions Install questions Site requirements to check in Fort Worth</desc>
+<rect width="960" height="870" fill="#f5f1e8"/>
+<style>
+@keyframes reveal { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+.item { opacity: 1; animation: reveal .65s ease both; animation-delay: var(--delay); }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<g font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" fill="#2b4030">
+<text x="48" y="70" font-size="32" font-weight="700">Article checklist</text>
+<g class="item" style="--delay:0.0s">
+<rect x="48" y="121" width="6" height="76" fill="#4e6242"/>
+<text x="76" y="145" font-size="24" font-weight="600">The difference between living and artificial</text>
+</g>
+<g class="item" style="--delay:0.2s">
+<rect x="48" y="241" width="6" height="76" fill="#4e6242"/>
+<text x="76" y="265" font-size="24" font-weight="600">What a living wall scope covers</text>
+</g>
+<g class="item" style="--delay:0.4s">
+<rect x="48" y="361" width="6" height="76" fill="#4e6242"/>
+<text x="76" y="385" font-size="24" font-weight="600">What an artificial green wall scope covers</text>
+</g>
+<g class="item" style="--delay:0.6s">
+<rect x="48" y="481" width="6" height="76" fill="#4e6242"/>
+<text x="76" y="505" font-size="24" font-weight="600">Product questions</text>
+</g>
+<g class="item" style="--delay:0.8s">
+<rect x="48" y="601" width="6" height="76" fill="#4e6242"/>
+<text x="76" y="625" font-size="24" font-weight="600">Install questions</text>
+</g>
+<g class="item" style="--delay:1.0s">
+<rect x="48" y="721" width="6" height="76" fill="#4e6242"/>
+<text x="76" y="745" font-size="24" font-weight="600">Site requirements to check in Fort Worth</text>
+</g>
+</g>
+</svg>
