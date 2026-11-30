@@ -8,7 +8,6 @@ tags: []
 draft: false
 ---
 
-<h1 id="green-wall-installation-in-fort-worth-living-vs-artificial">Green wall installation in Fort Worth: living vs. artificial</h1>
 <p>Before you plan a green wall for a Fort Worth building, patio or interior, decide which kind you are buying. A living wall is a planted system. An artificial wall is built from faux greenery panels. The two jobs have different scopes and site requirements, and each raises its own questions before anyone mounts a panel.</p>
 <h2 id="the-difference-between-living-and-artificial">The difference between living and artificial</h2>
 <p>A living wall uses real plants. An artificial green wall uses manufactured foliage, such as faux boxwood, ferns or mixed greenery, attached to panels. It does not grow, and it does not improve air quality. A seller who says otherwise is overstating the product.</p>
