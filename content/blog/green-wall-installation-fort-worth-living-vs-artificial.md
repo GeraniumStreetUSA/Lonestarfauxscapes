@@ -12,6 +12,9 @@ draft: false
 <h2 id="the-difference-between-living-and-artificial">The difference between living and artificial</h2>
 <p>A living wall uses real plants. An artificial green wall uses manufactured foliage, such as faux boxwood, ferns or mixed greenery, attached to panels. It does not grow, and it does not improve air quality. A seller who says otherwise is overstating the product.</p>
 <p>Most of the scope follows from that difference. A planted wall is a growing system that needs ongoing plant care. A faux wall needs no plant care, so your attention goes to materials, mounting and documentation.</p>
+
+<figure><picture><source srcset="/images/blog/green-wall-installation-fort-worth-living-vs-artificial/proof.avif" type="image/avif"><source srcset="/images/blog/green-wall-installation-fort-worth-living-vs-artificial/proof.webp" type="image/webp"><img src="/images/blog/green-wall-installation-fort-worth-living-vs-artificial/proof.webp" alt="A dense green foliage wall panel mounted along the exterior of a modern building." width="1600" height="1200" loading="lazy" decoding="async"></picture></figure>
+
 <h2 id="what-a-living-wall-scope-covers">What a living wall scope covers</h2>
 <p>If you are leaning toward real plants, ask the installer to put each part of the job in writing:</p>
 <ul>
@@ -84,11 +87,3 @@ draft: false
 <p>Measure the width and height of the area, note the wall material and any fixtures in the way, and check how much sun the spot gets.</p>
 <h2 id="next-step">Next step</h2>
 <p>Measure your wall, note the surface and sun exposure, and decide whether you can support real plants. Then contact LoneStar Fauxscapes with those details and your questions about artificial greenery, so the conversation starts with your actual site.</p>
-
-<figure><picture><source srcset="/images/blog/green-wall-installation-fort-worth-living-vs-artificial/hero.avif" type="image/avif"><source srcset="/images/blog/green-wall-installation-fort-worth-living-vs-artificial/hero.webp" type="image/webp"><img src="/images/blog/green-wall-installation-fort-worth-living-vs-artificial/hero.webp" alt="Green wall installation in Fort Worth: living vs. artificial" width="1600" height="900" loading="eager" decoding="async"></picture><figcaption>Illustration</figcaption></figure>
-
-<figure><picture><source srcset="/images/blog/green-wall-installation-fort-worth-living-vs-artificial/proof.avif" type="image/avif"><source srcset="/images/blog/green-wall-installation-fort-worth-living-vs-artificial/proof.webp" type="image/webp"><img src="/images/blog/green-wall-installation-fort-worth-living-vs-artificial/proof.webp" alt="A dense green foliage wall panel mounted along the exterior of a modern building." width="1600" height="1200" loading="lazy" decoding="async"></picture></figure>
-
-<figure><img src="/images/blog/green-wall-installation-fort-worth-living-vs-artificial/infographic.svg" alt="Article checklist" width="960" height="870" loading="lazy" decoding="async"><figcaption>Illustration</figcaption></figure>
-
-<figure><picture><source media="(prefers-reduced-motion: reduce)" srcset="/images/blog/green-wall-installation-fort-worth-living-vs-artificial/infographic.svg" type="image/svg+xml"><img src="/images/blog/green-wall-installation-fort-worth-living-vs-artificial/animation.svg" alt="Article checklist" width="960" height="870" loading="lazy" decoding="async"></picture><figcaption>Illustration</figcaption></figure>
