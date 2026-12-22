@@ -139,4 +139,4 @@ Artificial living walls and artificial hedges aren’t for everyone. But in Dall
 
 If you’re in **Uptown**, **Lakewood**, **Knox/Henderson**, or nearby and you’re deciding between a faux living wall and hedge panels, the next step is straightforward: get a site-specific plan for materials, attachment, and (when needed) fire-rating documentation that matches the exact product being installed. That’s how you end up with a wall that still looks like you meant it to, even after a couple of Dallas summers.
 
-Visit our [Dallas artificial hedges and living walls](/dallas) page for local details. We also serve [Houston](/houston), [San Antonio](/san-antonio), and [Sugar Land](/sugar-land).
+See [Dallas green wall mounting and quote preparation](/dallas) for what to measure and photograph. We also serve [Houston](/houston), [San Antonio](/san-antonio), and [Sugar Land](/sugar-land).

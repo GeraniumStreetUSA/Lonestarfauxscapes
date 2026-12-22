@@ -38,6 +38,7 @@ export interface MetroData {
   /** The H1. */
   title: string;
   lede: string;
+  installation?: { title: string; steps: readonly MetroNeed[] };
   needsTitle: string;
   needsIntro?: string;
   needs: readonly MetroNeed[];

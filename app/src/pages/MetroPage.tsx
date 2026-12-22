@@ -179,7 +179,13 @@ export default function MetroPage({ route, metro }: PageProps & { metro: MetroDa
   const guides = metro.guides ? guideRows(metro.guides) : [];
 
   // Alternate the ground backwards from the FAQ (it sits flush under its section, so that one is caliche).
-  const flow = ['needs', 'systems', ...(cases.length ? ['local'] : []), ...(guides.length ? ['guides'] : [])];
+  const flow = [
+    ...(metro.installation ? ['installation'] : []),
+    'needs',
+    'systems',
+    ...(cases.length ? ['local'] : []),
+    ...(guides.length ? ['guides'] : []),
+  ];
   const toneOf = (id: string): Tone => ((flow.length - 1 - flow.indexOf(id)) % 2 === 0 ? 'caliche' : 'limestone');
 
   const systemCells: Option[] = SYSTEMS.map((system) => ({
@@ -240,6 +246,12 @@ export default function MetroPage({ route, metro }: PageProps & { metro: MetroDa
         actions
         media={<HeroMedia metro={metro} />}
       />
+
+      {metro.installation ? (
+        <Section id="installation" title={metro.installation.title} tone={toneOf('installation')}>
+          <PointList items={metro.installation.steps} />
+        </Section>
+      ) : null}
 
       <Section
         id="needs"

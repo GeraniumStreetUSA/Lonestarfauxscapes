@@ -7,8 +7,25 @@ export const DALLAS: MetroData = {
   kind: 'metro',
   mapActive: 'Dallas',
   callout: '◦ DALLAS, TX',
-  title: 'Dallas artificial hedge installation and faux living walls',
-  lede: 'Hedges and green walls (living walls) for Dallas patios, storefronts, pool decks and backyard privacy, built to your measurements. No watering, no trimming.',
+  title: 'Artificial green walls in Dallas',
+  lede: 'We install artificial green walls in Dallas for lobbies, storefronts and patios. The panels are sized to your wall and need no irrigation. We also install artificial hedges for pool decks and backyard privacy.',
+  installation: {
+    title: 'Planning your green wall installation',
+    steps: [
+      {
+        title: 'Note the sun and wind',
+        text: 'For a Dallas patio or exterior wall, note how much direct sun it gets and how exposed it is to wind. Sun exposure helps guide foliage choice, and wind exposure affects mounting.',
+      },
+      {
+        title: 'Identify the mounting surface',
+        text: 'Panels can mount to a wall or a frame. Tell us what the surface is made of, such as brick, stucco or drywall. The site review confirms what can support the panels and how they fasten.',
+      },
+      {
+        title: 'Send dimensions and photos',
+        text: 'For a quote, send the wall width and height, a photo of the mounting surface and a wider photo that shows how to access it.',
+      },
+    ],
+  },
   needsTitle: 'What Dallas projects usually need',
   needsIntro:
     'In Dallas the work is often seen from the street, the pool deck and the dining room at once. It has to look built for the site.',

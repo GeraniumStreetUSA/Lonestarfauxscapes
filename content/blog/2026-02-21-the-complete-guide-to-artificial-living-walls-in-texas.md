@@ -157,7 +157,7 @@ Product pages:
 - [Pool living walls](/pool-living-wall)
 - [Vallum FRX architectural wall system](/vallum-frx)
 
-See local pages for [Dallas](/dallas), [Houston](/houston), [San Antonio](/san-antonio), and [Sugar Land](/sugar-land).
+If you're planning an [artificial green wall in Dallas](/dallas), see what to check before requesting a quote. See also the local pages for [Houston](/houston), [San Antonio](/san-antonio), and [Sugar Land](/sugar-land).
 
 ## FAQ
 

@@ -904,7 +904,7 @@ An artificial green wall can be the better fit when:
   <li class="gw-reveal"><span class="gw-check-icon gw-check-amber">&#10148;</span> You want green at a <strong>pool, patio, or fence line</strong> without irrigation near water features</li>
 </ul>
 
-For properties in [Dallas](/dallas), [Fort Worth](/fort-worth), [Houston](/houston), and [San Antonio](/san-antonio), artificial walls are often considered once the maintenance requirements of live walls become clear.
+If the upkeep tips the decision toward artificial foliage, see how to [plan a green wall installation in Dallas](/dallas), from checking the mounting surface to sending photos for a quote. You can also explore options in [Fort Worth](/fort-worth), [Houston](/houston), and [San Antonio](/san-antonio).
 
 ## If you're already maintaining a living wall and it's struggling
 

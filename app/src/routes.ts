@@ -234,8 +234,8 @@ export const STATIC_ROUTES: readonly Route[] = [
     { label: 'Gallery' }),
   // METRO PAGES
   page('/dallas', 'metro',
-    'Dallas Artificial Hedge Installation & Faux Living Walls',
-    'Artificial hedge, privacy screen, and faux living wall installation in Dallas for patios, retail, hospitality, and estate projects. Send dimensions for pricing.',
+    'Artificial Green Wall Installation in Dallas, TX',
+    'Plan an artificial green wall for a Dallas lobby, storefront or patio. See what affects mounting and what to send for a quote.',
     { label: 'Dallas', parent: LOCATIONS }),
   page('/fort-worth', 'metro',
     'Fort Worth Artificial Hedge Installation & Faux Living Walls',
