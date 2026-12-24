@@ -86,4 +86,4 @@ draft: false
 <h3 id="what-should-i-measure-before-asking-for-a-quote">What should I measure before asking for a quote?</h3>
 <p>Measure the width and height of the area, note the wall material and any fixtures in the way, and check how much sun the spot gets.</p>
 <h2 id="next-step">Next step</h2>
-<p>Measure your wall, note the surface and sun exposure, and decide whether you can support real plants. Then contact LoneStar Fauxscapes with those details and your questions about artificial greenery, so the conversation starts with your actual site.</p>
+<p>Measure your wall, note the surface and sun exposure, and decide whether you can support real plants. If you choose artificial panels, see <a href="/fort-worth">what to send LoneStar Fauxscapes for a Fort Worth installation quote</a>.</p>

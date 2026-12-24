@@ -7,15 +7,23 @@ export const FORT_WORTH: MetroData = {
   kind: 'metro',
   mapActive: 'Fort Worth',
   callout: '◦ FORT WORTH, TX',
-  title: 'Fort Worth artificial hedge installation and faux living walls',
-  lede: 'Feature walls, backyard privacy hedges and faux living walls for Fort Worth homes and commercial spaces. Built to your measurements, with nothing to water.',
-  needsTitle: 'What Fort Worth projects usually need',
+  title: 'Artificial green wall installation in Fort Worth',
+  lede: 'Planning a green wall installation in Fort Worth? We fit artificial foliage panels to lobby walls and patio frames. We also install artificial hedges for backyard privacy.',
+  needsTitle: 'How to plan your installation',
   needsIntro:
-    'Fort Worth mixes commercial districts, hospitality and large residential lots. The same panels can serve all three; the mounting and the paperwork differ.',
+    'For a quote on a Sundance Square storefront or a backyard patio, start with a photo of the wall and the space around it.',
   needs: [
     {
-      title: 'Feature walls for guest-facing spaces',
-      text: 'Restaurants, hotels and retail in places like Sundance Square and the Cultural District often want a green wall that holds up without a care schedule. Living wall panels do that.',
+      title: 'Wall measurements',
+      text: 'Measure the width and height of the area in feet. Mark any windows, outlets or signs on the photo.',
+    },
+    {
+      title: 'Panel mounting',
+      text: 'Tell us what the wall is made of. The surface helps determine how to fasten the panels and whether they need a frame.',
+    },
+    {
+      title: 'Sun exposure',
+      text: 'Note whether the wall is indoors or outdoors. For an exterior wall, tell us how much direct sun it gets during the day.',
     },
     {
       title: 'Estate and backyard privacy',

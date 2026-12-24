@@ -238,7 +238,7 @@ export const STATIC_ROUTES: readonly Route[] = [
     'Artificial hedge, privacy screen, and faux living wall installation in Dallas for patios, retail, hospitality, and estate projects. Send dimensions for pricing.',
     { label: 'Dallas', parent: LOCATIONS }),
   page('/fort-worth', 'metro',
-    'Fort Worth Artificial Hedge Installation & Faux Living Walls',
+    'Artificial Green Wall Installation in Fort Worth | Lone Star',
     'Artificial hedge, privacy screen, and faux living wall installation in Fort Worth for patios, commercial spaces, and homes. Send dimensions for pricing.',
     { label: 'Fort Worth', parent: LOCATIONS }),
   page('/houston', 'metro',
