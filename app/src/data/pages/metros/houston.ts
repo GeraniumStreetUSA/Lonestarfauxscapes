@@ -8,23 +8,23 @@ export const HOUSTON: MetroData = {
   mapActive: 'Houston',
   photo: 'houston',
   callout: '◦ HOUSTON, TX',
-  title: 'Artificial hedge and living wall installation in Houston, TX',
-  lede: 'Hedges and green walls (living walls) for Houston patios, storefronts and amenity decks. No irrigation, no live plants to lose to heat and humidity.',
-  needsTitle: 'What Houston projects usually need',
+  title: 'Artificial green walls and privacy hedges in Houston',
+  lede: 'An artificial green wall gives your Houston patio a backdrop without irrigation. A privacy hedge can screen your table from the sidewalk.',
+  needsTitle: 'Should you choose a green wall or a hedge?',
   needsIntro:
-    'Houston projects often turn on practical questions first: foot traffic, weather, upkeep and who coordinates the work.',
+    'Take a photo from where you sit. Include the wall, the window overlooking your pool or the path people take past your tables.',
   needs: [
     {
-      title: 'Patio edges that steer people',
-      text: 'A hedge barrier can define a patio and keep people from cutting through seating, without looking like a temporary divider. One Houston restaurant did exactly that, below.',
+      title: 'For a blank wall',
+      text: 'Measure the width and height of the area you want to cover. We cut mixed foliage panels to fit and check how they’ll attach to the wall or frame during the site review.',
     },
     {
-      title: 'Cleaner frontage over rough conditions',
-      text: 'Existing concrete barriers and hardscape can often stay where they are while panels cover them. A Houston storefront did this, below. Areas like Downtown and the Galleria are a typical fit for frontage work.',
+      title: 'For pool or patio privacy',
+      text: 'A hedge that screens the street may still leave you in view of an upstairs window. We use the angle from the pool or patio to work out how tall the screen needs to be.',
     },
     {
-      title: 'Greenery that does not need soil or water',
-      text: 'Pool decks, terraces and shared lounges in places like River Oaks and the Heights want screening that stays full in wet, humid weather. Standard foliage is UV-stabilized for outdoor sun; rinse off dust and pollen now and then.',
+      title: 'For a busy walkway',
+      text: 'At a Houston restaurant, we anchored boxwood hedge panels to the concrete patio to guide people around the tables. At a Houston storefront, we covered the existing concrete barriers with hedge panels.',
     },
   ],
   systems: {

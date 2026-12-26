@@ -42,7 +42,7 @@ Most people start looking for an artificial living wall Texas installer for one 
 ### Privacy that doesn’t turn into a weekly chore
 An **artificial privacy hedge** makes sense when a wood fence feels stark, or when you can’t add fence height because of HOA rules or driveway sightline limits. A hedge fence extension can change how a yard feels without rebuilding the fence. It attaches to the face of your fence or wall, generally with steel square tube, and comes down 1 ft for every 2 ft of extension height, so a 3 ft extension overlaps the fence by 1.5 ft; the foliage covers the tube at the bottom.
 
-In Houston, privacy is often about **pool and patio season**. Outdoor areas get used early and late in the year, so people want screening that looks the same in February as it does in August.
+In Houston, privacy is often about **pool and patio season**. Outdoor areas get used early and late in the year, so people want screening that looks the same in February as it does in August. See how to choose a [privacy hedge for a Houston pool or patio](/houston) based on the view you want to block.
 
 ### Consistent green where real plants struggle
 Houston’s humidity is no joke. Neither are fungus, pests, or the way some courtyards turn into heat traps between buildings. A real vine wall can look great, until it thins out, scorches on a south-facing wall, or goes patchy where sprinklers don’t hit.

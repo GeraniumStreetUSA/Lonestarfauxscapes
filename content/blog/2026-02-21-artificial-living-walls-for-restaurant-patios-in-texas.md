@@ -88,7 +88,7 @@ This applies regardless of fire rating: don't mount decorative materials (artifi
 
 The best restaurant living walls use mixed foliage, ferns, grasses, trailing vines, mosses, and small accent plants layered at different depths. This creates the dimensional, "planted" look that reads as an intentional design element rather than a green sheet on the wall.
 
-For a detailed comparison of living walls vs. hedge panels, see our [complete guide to artificial living walls in Texas](/blog/the-complete-guide-to-artificial-living-walls-in-texas).
+For a detailed comparison of living walls vs. hedge panels, see our [complete guide to artificial living walls in Texas](/blog/the-complete-guide-to-artificial-living-walls-in-texas). One [Houston restaurant used hedge panels](/houston) to guide foot traffic around outdoor tables.
 
 ### Lighting integration
 
