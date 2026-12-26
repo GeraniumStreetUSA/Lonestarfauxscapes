@@ -242,7 +242,7 @@ export const STATIC_ROUTES: readonly Route[] = [
     'Artificial hedge, privacy screen, and faux living wall installation in Fort Worth for patios, commercial spaces, and homes. Send dimensions for pricing.',
     { label: 'Fort Worth', parent: LOCATIONS }),
   page('/houston', 'metro',
-    'Houston Artificial Hedges & Living Walls | Lone Star',
+    'Artificial Green Walls & Privacy Hedges in Houston | Lone Star',
     'Houston artificial hedges & living walls built for humidity. Fire-rated upgrade, HOA-friendly, no watering. Free quotes for patios and commercial.',
     { label: 'Houston', parent: LOCATIONS }),
   page('/austin', 'metro',
