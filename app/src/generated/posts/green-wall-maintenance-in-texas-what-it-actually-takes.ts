@@ -6,9 +6,9 @@ import type { BlogPost } from '../../data/blog.ts';
 export const post: BlogPost = {
   "slug": "green-wall-maintenance-in-texas-what-it-actually-takes",
   "path": "/blog/green-wall-maintenance-in-texas-what-it-actually-takes",
-  "title": "Green Wall Maintenance in Dallas, TX: Living vs. Artificial Walls",
-  "seoTitle": "Green Wall Maintenance Dallas TX: Living vs Artificial",
-  "description": "Compare living green wall maintenance in Dallas with artificial living wall care, including upkeep, Texas heat risks, and pre-installation planning.",
+  "title": "How to Maintain Living and Artificial Green Walls in Dallas",
+  "seoTitle": "Green Wall Maintenance in Dallas, TX: Living vs. Artificial",
+  "description": "Compare green wall care in Dallas, TX, from checking irrigation and pruning live plants in summer heat to rinsing dust off artificial panels.",
   "date": "2026-03-25",
   "displayDate": "Mar 25, 2026",
   "category": "Guides",
@@ -33,7 +33,7 @@ export const post: BlogPost = {
   "image": "/images/living_walls/living-wall-3.jpg",
   "imageWidth": 1800,
   "imageHeight": 1350,
-  "imageAlt": "Green Wall Maintenance in Dallas, TX: Living vs. Artificial Walls",
+  "imageAlt": "How to Maintain Living and Artificial Green Walls in Dallas",
   "imageVariants": {
     "base": "/images/blog-r/living_walls-living-wall-3-jpg",
     "widths": [
