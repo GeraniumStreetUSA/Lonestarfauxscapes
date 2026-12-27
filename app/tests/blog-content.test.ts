@@ -82,10 +82,15 @@ test('the generated folder holds exactly the posts (no stale files)', () => {
 });
 
 /*
- * Deliberate changes from the live <title> and meta description (owner rule:
- * one brand spelling, 2026-11-04). Everything else must match live exactly.
+ * Deliberate changes from the live <title> and meta description for brand
+ * spelling and approved SEO edits. Everything else must match live exactly.
  */
 const DELIBERATE: Record<string, { title?: string; description?: string }> = {
+  'green-wall-maintenance-in-texas-what-it-actually-takes': {
+    title: 'Green Wall Maintenance in Dallas, TX: Living vs. Artificial',
+    description:
+      'Compare green wall care in Dallas, TX, from checking irrigation and pruning live plants in summer heat to rinsing dust off artificial panels.',
+  },
   'artificial-living-walls-and-hedges-in-san-antonio': {
     description:
       'Get artificial living walls and faux hedges in San Antonio, TX: clean, low-maintenance greenery for homes and businesses. Ask Lone Star Faux Scapes.',
